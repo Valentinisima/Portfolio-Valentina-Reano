@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natalia Valentina Reaño Miranda</title>
+<meta name="description" content="Portfolio of N. V. Reaño Miranda — Investment analysis, market intelligence, cross-border operations. Trade and Investment Advisor, Spanish Economic and Commercial Office in Brasília.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #FFFFFF;
+  --bg-alt: #F7F8FA;
+  --text: #0A0E14;
+  --text-mid: #1F242C;
+  --muted: #4A5260;
+  --soft: #8892A0;
+  --line: #E5E7EB;
+  --line-strong: #CDD2DA;
+
+  --navy: #0B2447;
+  --navy-mid: #1E3A5F;
+  --navy-light: #5B7A9E;
+  --navy-tint: #F0F4FA;
+
+  --serif: "Source Serif 4", "Source Serif Pro", Georgia, serif;
+  --sans: "Inter", -apple-system, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  --measure: 720px;
+  --hero-measure: 820px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "kern" 1, "ss01" 1, "cv11" 1;
+}
+h1, h2, h3, h4 { margin: 0; }
+a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(11,36,71,.35);
+  transition: text-decoration-color .15s, color .15s;
+}
+a:hover {
+  text-decoration-color: var(--navy);
+  color: var(--navy-mid);
+}
+
+.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 28px; }
+.wrap-wide { max-width: var(--hero-measure); margin: 0 auto; padding: 0 28px; }
+
+/* ---- masthead band ---- */
+.masthead {
+  background: var(--navy);
+  height: 6px;
+  width: 100%;
+}
+
+/* ---- hero ---- */
+.hero { padding: 88px 0 80px; }
+.hero .eyebrow {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.hero .eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--navy);
+  display: inline-block;
+}
+.hero h1 {
+  font-family: var(--serif);
+  font-size: 64px;
+  font-weight: 500;
+  letter-spacing: -0.022em;
+  line-height: 1.02;
+  color: var(--text);
+  margin-bottom: 26px;
+}
+.hero .role {
+  font-family: var(--sans);
+  font-size: 15.5px;
+  color: var(--muted);
+  margin-bottom: 36px;
+  letter-spacing: 0.005em;
+  line-height: 1.5;
+}
+.hero .role b {
+  color: var(--text);
+  font-weight: 600;
+}
+.hero .lede {
+  font-family: var(--sans);
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--text-mid);
+  margin: 0;
+  max-width: 660px;
+  letter-spacing: -0.005em;
+}
+.hero .links {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-family: var(--sans);
+  font-size: 14.5px;
+}
+.hero .links a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 2px;
+  color: var(--text);
+  font-weight: 500;
+}
+.hero .links a:hover {
+  border-bottom-color: var(--navy);
+  color: var(--navy);
+}
+
+/* ---- section header ---- */
+section {
+  padding: 80px 0;
+  border-top: 1px solid var(--line);
+}
+section > .wrap > h2 {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin-bottom: 48px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+section > .wrap > h2::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--navy);
+  display: inline-block;
+}
+
+/* ---- briefings list ---- */
+.briefings-intro {
+  font-size: 17px;
+  color: var(--muted);
+  margin: -32px 0 48px;
+  max-width: 580px;
+  line-height: 1.55;
+}
+.briefings { display: flex; flex-direction: column; }
+.briefing-item {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 24px;
+  align-items: start;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--text);
+  transition: padding-left .25s ease;
+}
+.briefing-item:first-child {
+  border-top: 0;
+  padding-top: 8px;
+}
+.briefing-item:hover { padding-left: 8px; }
+.briefing-item:hover h3 { color: var(--navy); }
+.briefing-item:hover .num { color: var(--navy); }
+.briefing-item .num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 44px;
+  color: var(--soft);
+  line-height: 1;
+  padding-top: 4px;
+  font-variant-numeric: oldstyle-nums;
+  transition: color .15s;
+}
+.briefing-item h3 {
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 500;
+  margin: 0 0 8px;
+  letter-spacing: -0.012em;
+  line-height: 1.22;
+  color: var(--text);
+}
+.briefing-item p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 580px;
+}
+.briefing-item .meta {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  color: var(--soft);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 500;
+}
+
+/* ---- prose (about) ---- */
+.prose p {
+  margin: 18px 0;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--text-mid);
+  max-width: 640px;
+}
+.prose p:first-child { margin-top: 0; }
+.prose strong { color: var(--text); font-weight: 600; }
+
+/* ---- experience: dates left ---- */
+.cv-block { display: flex; flex-direction: column; gap: 40px; }
+.cv-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 32px;
+  align-items: baseline;
+}
+.cv-row .when {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--soft);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.cv-row h3 {
+  font-family: var(--serif);
+  font-size: 20px;
+  margin: 0 0 4px;
+  font-weight: 600;
+  letter-spacing: -0.008em;
+  color: var(--text);
+}
+.cv-row .org {
+  font-family: var(--sans);
+  color: var(--navy);
+  font-size: 14.5px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  letter-spacing: 0.005em;
+}
+.cv-row p {
+  margin: 8px 0 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-mid);
+  max-width: 600px;
+}
+
+/* education slightly tighter */
+.cv-row.degree h3 { font-size: 18px; }
+.cv-row.degree .org { font-size: 14px; color: var(--muted); }
+.cv-row.degree p { font-size: 15.5px; }
+
+/* ---- skills + langs ---- */
+.twocol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+}
+.col h3 {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.col h3.next { margin-top: 40px; }
+.col ul { list-style: none; padding: 0; margin: 0; }
+.col li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+  line-height: 1.45;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--text-mid);
+}
+.col li:last-child { border-bottom: 0; }
+.col li span {
+  color: var(--soft);
+  font-size: 12.5px;
+  text-align: right;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.col li b { font-weight: 600; color: var(--text); }
+
+/* ---- contact ---- */
+.contact { padding: 96px 0 128px; border-top: 1px solid var(--line); }
+.contact .wrap {
+  max-width: var(--hero-measure);
+}
+.contact h2 { margin-bottom: 36px; }
+.contact-headline {
+  font-family: var(--serif);
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  margin: 0 0 22px;
+  max-width: 580px;
+  color: var(--text);
+}
+.contact p {
+  font-size: 17.5px;
+  max-width: 560px;
+  margin: 0 0 32px;
+  line-height: 1.55;
+  color: var(--text-mid);
+}
+.contact .channels {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  gap: 10px 32px;
+  align-items: baseline;
+}
+.contact .channels .label {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--soft);
+  font-weight: 500;
+}
+.contact .channels a {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text);
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 1px;
+}
+.contact .channels a:hover { border-bottom-color: var(--navy); color: var(--navy); }
+
+/* ---- report (briefing) view ---- */
+.report-view { display: none; padding: 0 0 100px; }
+.report-view.active { display: block; }
+.report-view .back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 32px 0 44px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.report-view .back:hover { color: var(--navy); }
+.report-view .ref {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--navy);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.report-view .ref::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--navy);
+  display: inline-block;
+}
+.report-view h1 {
+  font-family: var(--serif);
+  font-size: 44px;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  font-weight: 500;
+  line-height: 1.08;
+  color: var(--text);
+  max-width: 720px;
+}
+.report-view .lede {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--muted);
+  font-style: italic;
+  line-height: 1.45;
+  margin: 0 0 36px;
+  max-width: 640px;
+  font-weight: 400;
+}
+.report-view .meta {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--soft);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+  margin-bottom: 48px;
+  display: flex;
+  gap: 36px;
+  flex-wrap: wrap;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.report-view .meta b {
+  color: var(--text);
+  font-weight: 600;
+  margin-right: 6px;
+}
+.report-view h2 {
+  font-family: var(--serif);
+  font-size: 26px;
+  margin: 52px 0 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  line-height: 1.2;
+}
+.report-view h3 {
+  font-family: var(--sans);
+  font-size: 13px;
+  margin: 32px 0 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+.report-view p {
+  margin: 16px 0;
+  color: var(--text-mid);
+  font-size: 17px;
+  line-height: 1.7;
+  max-width: 680px;
+}
+.report-view ul, .report-view ol {
+  margin: 16px 0;
+  padding-left: 26px;
+  max-width: 680px;
+}
+.report-view li {
+  margin: 8px 0;
+  color: var(--text-mid);
+  font-size: 17px;
+  line-height: 1.65;
+}
+.report-view strong { font-weight: 600; color: var(--text); }
+.report-view em { font-style: italic; }
+.report-view .sources {
+  margin-top: 72px;
+  padding-top: 36px;
+  border-top: 1px solid var(--line);
+}
+.report-view .sources h3 {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+.report-view .sources ol {
+  padding-left: 28px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+  font-family: var(--sans);
+  max-width: 720px;
+}
+.report-view .sources li { margin-bottom: 10px; font-size: 13.5px; }
+.report-view .sources li::marker { color: var(--soft); }
+
+.report-view .also {
+  margin-top: 72px;
+  padding: 40px 0 0;
+  border-top: 1px solid var(--line);
+}
+.report-view .also h3 {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+.report-view .also a {
+  display: block;
+  padding: 14px 0;
+  text-decoration: none;
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 17px;
+  border-bottom: 1px solid var(--line);
+  letter-spacing: -0.008em;
+  transition: padding-left .2s, color .15s;
+}
+.report-view .also a:hover {
+  color: var(--navy);
+  padding-left: 6px;
+}
+.report-view .also a:last-child { border-bottom: 0; }
+
+/* ---- responsive ---- */
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  .hero { padding: 56px 0 60px; }
+  .hero h1 { font-size: 40px; }
+  .hero .lede { font-size: 18.5px; }
+  section { padding: 56px 0; }
+  .briefing-item { grid-template-columns: 50px 1fr; gap: 16px; }
+  .briefing-item .num { font-size: 32px; }
+  .briefing-item h3 { font-size: 20px; }
+  .cv-row { grid-template-columns: 1fr; gap: 8px; }
+  .cv-row .when { padding-top: 0; margin-bottom: 4px; }
+  .twocol { grid-template-columns: 1fr; gap: 40px; }
+  .contact-headline { font-size: 26px; }
+  .report-view h1 { font-size: 30px; }
+  .report-view .lede { font-size: 18.5px; }
+}
+
+@media print {
+  body { background: white; }
+  .masthead { display: none; }
+  .back, .also { display: none; }
+  a { color: black; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="masthead"></div>
+
+
+<div id="view-main">
+
+  <header class="hero">
+    <div class="wrap-wide">
+      <div class="eyebrow">Investment analysis &nbsp;·&nbsp; Market intelligence &nbsp;·&nbsp; Cross-border operations</div>
+      <h1>Natalia Valentina<br>Reaño Miranda</h1>
+      <div class="role"><b>Trade and Investment Advisor</b> &nbsp;·&nbsp; Spanish Economic and Commercial Office, Brasília</div>
+      <p class="lede">I work on the analysis of complex international operations — the financial structure of a transaction, the regulatory and political context around it, and the sector dynamics that shape how it plays out. My background combines economics, international politics and applied social research.</p>
+      <div class="links">
+        <a href="mailto:nvalentinarm@hotmail.com">nvalentinarm@hotmail.com</a>
+        <a href="https://linkedin.com/in/nvalentinarm" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Portfolio</h2>
+      <p class="briefings-intro">Six original briefings on Brazil, Latin America and the EU–Mercosur framework. Each works from public data and cites its sources. Click any of them to read in this same page.</p>
+      <div class="briefings">
+        
+        <a class="briefing-item" href="#brazil-mining">
+          <div class="num">01</div>
+          <div>
+            <h3>Brazil's Critical Minerals: From Endowment to Industrial Policy</h3>
+            <p>PL 2780/2024 has just cleared the Lower House. Implementation begins now, and that is where the agreement is decided.</p>
+            <div class="meta">June 2026  ·  Brazil · Mining</div>
+          </div>
+        </a>
+
+        <a class="briefing-item" href="#brazil-macro">
+          <div class="num">02</div>
+          <div>
+            <h3>Brazil 2026 — Macro on an Election-Year Frame</h3>
+            <p>Selic still tight, growth slowing, fiscal frame under visible strain, and a presidential vote on 4 October. The year is decided by what comes after it.</p>
+            <div class="meta">March 2026  ·  Brazil · Macro</div>
+          </div>
+        </a>
+
+        <a class="briefing-item" href="#latam-outlook">
+          <div class="num">03</div>
+          <div>
+            <h3>Latin America 2026 — The Differentiation Beneath the Aggregate</h3>
+            <p>Multilateral consensus puts the region at 2.1–2.3%. For the fourth straight year. The interesting story is the divergence underneath that flat line.</p>
+            <div class="meta">April 2026  ·  Latin America · Macro</div>
+          </div>
+        </a>
+
+        <a class="briefing-item" href="#eu-mercosur">
+          <div class="num">04</div>
+          <div>
+            <h3>EU–Mercosur Partnership Agreement — State of Play</h3>
+            <p>Twenty-five years of negotiation closed in January. The trade pillar entered provisional application on 1 May. What matters now is political durability.</p>
+            <div class="meta">May 2026  ·  EU · Mercosur · Trade</div>
+          </div>
+        </a>
+
+        <a class="briefing-item" href="#investment-pipeline">
+          <div class="num">05</div>
+          <div>
+            <h3>Investment Pipeline 2026 — Brazil &amp; Latin America</h3>
+            <p>Behind the 2.3% regional headline sits an active concession and PPP pipeline. A map of where deal flow is concentrated, by country, sector and financing structure.</p>
+            <div class="meta">February 2026  ·  LAC · Infrastructure</div>
+          </div>
+        </a>
+
+        <a class="briefing-item" href="#multilateral-finance">
+          <div class="num">06</div>
+          <div>
+            <h3>Multilateral and Development Finance in Latin America</h3>
+            <p>IDB at US$500 bn over ten years, CAF at US$22 bn through 2035, BNDES at its largest envelope in a decade. The next decade of regional capex runs through these balance sheets.</p>
+            <div class="meta">April 2026  ·  LAC · Development finance</div>
+          </div>
+        </a>
+        <a class="briefing-item" href="#brazil-china">
+          <div class="num">07</div>
+          <div>
+            <h3>Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</h3>
+            <p>Chinese FDI in Brazil grew over 100% in the last year, distributed across 39 simultaneous projects. The bilateral has moved from commodity trade to industrial integration — and that changes the risk calculus for everyone else.</p>
+            <div class="meta">March 2026  ·  Brazil · China · Geopolitics</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>About</h2>
+      <div class="prose">
+        <p>I joined the Economic and Commercial Office of the Spanish Embassy in Brasília in January 2026, after the ICEX MBA in International Management. My work covers investment evaluation, sector and market intelligence, country and regulatory risk, and the institutional reading of how decisions get made — both for Spanish firms operating abroad and for the broader trade and investment relationship between the two countries.</p>
+        <p>My training combines an MBA in International Management from ICEX (49th cohort, competitive selection) and a master's in International Politics at the Universidad Complutense de Madrid with an undergraduate degree in Social and Cultural Anthropology from the Universidad Autónoma de Madrid, including an Erasmus year at Sapienza University in Rome. That mix lets me read an operation through more than one lens: its financial and regulatory structure, the country and sector context, and the institutional dynamics that ultimately drive execution.</p>
+        <p>What motivates me, underneath all of it, is fairly simple: I like understanding how things actually work — a market, an institution, a deal — well enough to help someone make a better decision with it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Experience</h2>
+      <div class="cv-block">
+
+        <div class="cv-row">
+          <div class="when">Jan 2026 — Dec 2026</div>
+          <div>
+            <h3>Trade and Investment Advisor</h3>
+            <div class="org">Spanish Economic and Commercial Office  ·  Brasília, Brazil</div>
+            <p>Identify and assess investment and business opportunities for Spanish firms across strategic sectors — energy, infrastructure, mining, oil &amp; gas, technology and water — many under public-private partnership and concession frameworks. Produce market studies, sector reports and country-risk briefings that underpin firms' market-entry decisions. Monitor regulatory and legislative developments shaping market access. Support firms throughout their internationalisation — partner screening, market-entry strategy, follow-up of business contacts via Salesforce CRM. Coordinate institutional agendas with public and private stakeholders and represent the Office at sector fairs and events.</p>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="when">Sep 2025 — Dec 2025</div>
+          <div>
+            <h3>Administrative Assistant — International Operations</h3>
+            <div class="org">BMW Bank Financial Services  ·  Madrid</div>
+            <p>Reviewed contracts on sustainable-mobility projects, contributing to compliance monitoring. Financial and budget tracking for IT projects: forecasting and analysis of budget variances. Cross-functional coordination between technical and finance teams, with international coordination with BMW Group headquarters in Munich for IT financial planning and budget alignment.</p>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="when">Dec 2019 — Dec 2025</div>
+          <div>
+            <h3>Administrative Assistant</h3>
+            <div class="org">Loterías y Apuestas del Estado (Spanish State Lottery)  ·  Madrid</div>
+            <p>Documentation, accounting support and regulatory-compliance tasks across corporate processes, including direct customer service and resolution of enquiries.</p>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="when">Sep 2022 — May 2023</div>
+          <div>
+            <h3>Research Assistant</h3>
+            <div class="org">Dept. of Social and Cultural Anthropology  ·  Universidad Autónoma de Madrid</div>
+            <p>Applied qualitative research on the socio-economic impact of development projects. Organisation of academic events and training sessions, coordinating speakers, logistics and attendees.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Education</h2>
+      <div class="cv-block">
+
+        <div class="cv-row degree">
+          <div class="when">Oct 2024 — Sep 2025</div>
+          <div>
+            <h3>MBA in International Management — ICEX Scholarship, 49th Cohort</h3>
+            <div class="org">ICEX-CECO &amp; Universidad Internacional Menéndez Pelayo (UIMP)  ·  Madrid</div>
+            <p>Competitive selection. Programme focused on the financing of international operations, multilateral projects, internationalisation strategy and the management of complex transactions in cross-border environments.</p>
+          </div>
+        </div>
+
+        <div class="cv-row degree">
+          <div class="when">Sep 2023 — Jun 2024</div>
+          <div>
+            <h3>MA in International Politics — Sectoral and Area Studies</h3>
+            <div class="org">Universidad Complutense de Madrid (UCM)  ·  Madrid</div>
+            <p>International political economy, sovereign risk, multilateral institutions and regional studies across Latin America, the EU, MENA and Asia. Coursework in global governance, international cooperation, geopolitical analysis and development finance in emerging economies.</p>
+          </div>
+        </div>
+
+        <div class="cv-row degree">
+          <div class="when">Sep 2019 — Jun 2023</div>
+          <div>
+            <h3>BA in Social and Cultural Anthropology</h3>
+            <div class="org">Universidad Autónoma de Madrid (UAM)  ·  Erasmus: Sapienza University of Rome (2021–22)</div>
+            <p>Grounding in applied social research, with work centred on governance, non-financial risk and the socio-economic impact of international projects.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Skills &amp; Languages</h2>
+      <div class="twocol">
+        <div class="col">
+          <h3>Areas of work</h3>
+          <ul>
+            <li>Investment assessment &amp; public-private partnership frameworks</li>
+            <li>Country, sovereign &amp; regulatory risk</li>
+            <li>Sector intelligence &amp; market research</li>
+            <li>Market-entry strategy &amp; business development</li>
+            <li>Geopolitical &amp; political-economic analysis</li>
+            <li>Development &amp; multilateral finance principles</li>
+            <li>Applied research (qualitative &amp; quantitative)</li>
+            <li>Energy, infrastructure, raw materials &amp; supply chain</li>
+            <li>Cross-border operations, budgets &amp; contracts</li>
+            <li>Excel, MS Office, Salesforce CRM, AI tools</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Languages</h3>
+          <ul>
+            <li><b>Spanish</b> <span>Native</span></li>
+            <li><b>English</b> <span>C1 · Cambridge CAE</span></li>
+            <li><b>Portuguese</b> <span>C1 · Professional</span></li>
+            <li><b>Italian</b> <span>B2 · Sapienza</span></li>
+            <li><b>French</b> <span>B2 · DELF</span></li>
+          </ul>
+          <h3 class="next">Additional training</h3>
+          <ul>
+            <li>Green Investment in Renewable Energy <span>ADBI · 2025</span></li>
+            <li>Private Financing of Infrastructure <span>ADBI · 2025</span></li>
+            <li>INCOTERMS 2020 <span>ICEX-CECO · 2025</span></li>
+            <li>Development Economics <span>CAF · 2023</span></li>
+            <li>Geopolitics &amp; Global Governance <span>ESADE · 2020</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <h3 class="contact-headline">Let's talk about what you're working on.</h3>
+      <p>If there's a project, an open role or a market you're trying to read — I'm happy to have a conversation. Email tends to be the fastest way in.</p>
+      <div class="channels">
+        <span class="label">Email</span><a href="mailto:nvalentinarm@hotmail.com">nvalentinarm@hotmail.com</a>
+        <span class="label">LinkedIn</span><a href="https://linkedin.com/in/nvalentinarm" target="_blank" rel="noopener">linkedin.com/in/nvalentinarm</a>
+        <span class="label">Based in</span><span>Brasília · open to international mobility</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+
+
+<article class="report-view" id="r-brazil-mining" data-title="Brazil's Critical Minerals: From Endowment to Industrial Policy">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 01</div>
+    <h1>Brazil's Critical Minerals: From Endowment to Industrial Policy</h1>
+    <p class="lede">PL 2780/2024 has just cleared the Lower House. Implementation begins now, and that is where the agreement is decided.</p>
+    <div class="meta">
+      <span><b>Date</b> June 2026</span>
+      <span><b>Coverage</b> Brazil · Mining</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+    
+<p>The Lower House approval of PL 2780/2024 on 6 May 2026 closes an eighteen-month legislative cycle and opens a contested implementation phase. Brazil now has the legal scaffolding — pending Senate review — of a national policy for critical and strategic minerals (PNMCE), an oversight body linked to the Presidency of the Republic (CIMCE), a Fundo Garantidor da Atividade Mineral (FGAM) capitalised at R$5 bn with a projected leverage ratio of 8–10x (unlocking up to R$40–50 bn in total investment), a programme of graduated tax credits scaled by processing depth (PFMCE), incentivised debentures extended to the mining sector, and a dedicated R&amp;D fund financed by 0.5% of sector revenue. The bill also amends Laws 11.488/2007, 13.334/2016, 13.575/2017 and 14.801/2024.</p>
+
+<p>IBRAM projects roughly US$76.9 bn in mining-sector investment over 2026–2030, a 12.5% increase over the previous five-year cycle, with US$21.3 bn directed specifically to critical-minerals projects (+15.2%). Brazil enters this cycle with the world's largest niobium reserves (94% of global supply), the second-largest reserves of graphite and rare earths, and the third-largest of iron ore and nickel.</p>
+
+<h2>The Spain–Brazil mineral corridor</h2>
+
+<p>Spain imported €1,595 m in minerals from Brazil over the 2023–2025 period, concentrated in three products: copper (€1,355 m), nickel (€144 m) and niobio (€64.8 m). The importing ecosystem is narrow — only two industrial segments, metallurgy/steelmaking (72%) and chemical trading (12.6%), account for 84% of the total value. Spanish capital dominates the lithium (71%), aluminium (67%), manganese (67%) and rare-earths (60%) import segments; US capital controls titanium (67%) and graphite (100%); and copper is 100% controlled by foreign capital (US, Swiss and Luxembourgish).</p>
+
+<p>There is also an indirect flow. Germany already buys graphite (14.0% market share), manganese (21.6%) and silicon (12.3%) directly from Brazil — shares far above Spain's — and an estimated €3.5 m that Spain purchases from France and Germany has Brazilian origin. The implication is that Spain can import directly from Brazil minerals it currently buys via European intermediaries, cutting cost and securing traceability.</p>
+
+<p>The bilateral framework was formalised on 17 April 2026, when Spain and Brazil signed a Memorandum of Understanding on critical minerals at the I Cumbre bilateral in Barcelona. The MoU, with an initial five-year term, covers the full value chain (prospection, mining, refining, recycling and transformation) and includes mechanisms for technical, regulatory and institutional exchange, joint R&amp;D projects, and a Joint Working Group for the identification of cooperation and investment opportunities.</p>
+
+<h2>The financial architecture of PL 2780/2024</h2>
+
+<p>The instruments were designed from a specific diagnosis: BNDES had identified 56 technically viable mining projects that were stalled because the promoting companies — mostly mid-sized or small — lacked the assets to collateralise the required financing. The FGAM acts as a public guarantor: by assuming part of the default risk, it allows banks to lend without the patrimonial guarantees that these companies do not have. The graduated tax credits work on a clear logic: the higher the value added of the final product obtained on Brazilian territory, the greater the fiscal deduction — a lithium hydroxide is taxed less than a carbonate, and a carbonate less than crude ore. The incentive extends to purchasers of those processed products, so the stimulus runs along the entire value chain rather than concentrating on the extractive link alone.</p>
+
+<p>Beyond the PL, the public financing ecosystem is already operational. BNDES's <em>Mais Inovação</em> line finances pioneer plants and digitalisation at TR + 2% per annum (effective cost ~3% vs. ~15% from commercial banks). The <em>Fundo Clima</em>, with R$27 bn for 2026, finances industrial decarbonisation. <em>Brasil Soberano II</em>, with R$21 bn, explicitly includes critical minerals among its priority sectors. A new <em>BNDES–Vale fund</em> targeting R$1 bn in equity for junior exploration companies was due to begin investing immediately after the June 2026 international seminar. FINEP, the public innovation agency, has supported 200 mining-sector projects totalling R$1.6 bn, and EMBRAPII has financed 350 projects worth R$800 m in the mining-metallurgical sector alone.</p>
+
+<h2>Why this matters now</h2>
+
+<p>Three forces have converged on Brazil's mineral endowment within a twelve-month window. The energy transition has compressed the timeline for securing inputs to battery, magnet and grid technologies. The United States has elevated critical-mineral supply security to a top economic and foreign-policy priority, signing eleven bilateral frameworks at the February 2026 Critical Minerals Ministerial — none of them, notably, with Brazil. And the buildout of artificial-intelligence infrastructure has added a structural demand vector for copper, nickel and rare-earth permanent magnets.</p>
+
+<p>The geopolitical reading is clear: the US identified Brazil and Malaysia as having the most easily processable ionic-clay rare-earth deposits — the segment where Chinese dominance is most acute (concentrated in Jiangxi province). Brazilian deposits in the state of Goiás have attracted considerable strategic interest. Four of Brazil's South American neighbours (Argentina, Peru, Ecuador, Paraguay) signed bilateral MOUs with Washington in February 2026; Brazil did not. The Lula–Modi summit on 21 February 2026 produced a bilateral agreement on critical minerals and rare earths. The EU dimension runs through the iTA in provisional application from 1 May 2026 and the RAMP (Raw Materials Partnership for the Green and Digital Transition), a €385 m research consortium coordinated by Sweden's Vinnova, to which Brazil has contributed €42 m via EMBRAPA.</p>
+
+<h2>Institutional capacity: the binding constraint</h2>
+
+<p>The sector's institutional architecture operates well below its mandate. The ANM (the mining regulatory agency) was described by its own director-general as in a state of "institutional indigence." The SGB-CPRM (Geological Survey of Brazil) has mapped only 25–30% of the country's real geological potential; it reactivated aerogeophysical surveys in Goiás and Tocantins in December 2025, targeting the ionic-clay deposits of greatest strategic interest. The CETEM (the sole federal centre for mineral technology) has only three full-time researchers on rare earths, despite holding a proprietary patent for the separation of light and heavy rare-earth oxides. The Magbras project, funded at R$73 m and designed to develop the full permanent-magnet value chain in Brazil, has assembled 28 companies in under six months — but participants were explicit that R$73 m is insufficient for a challenge of this industrial scale.</p>
+
+<p>The most immediate institutional lever is the effective decontingenciamento of the CFEM (the mining royalty): the 2017 law already assigns a percentage of CFEM revenue directly to ANM, SGB-CPRM and CETEM, but the Executive routinely withholds those funds for budgetary reasons. Releasing them would be the highest-impact, lowest-fiscal-cost measure available.</p>
+
+<h2>Signposts</h2>
+
+<p>Senate amendments that weaken CIMCE or redirect FGAM funds remain the most immediate legislative risk; no rapporteur had been designated at the time of the June 2026 seminar. The October 2026 election creates discontinuity risk. Environmental-licensing capacity at IBAMA remains a binding constraint. An overly restrictive implementation of the CIMCE governance council — extending its screening mandate to routine corporate changes rather than genuinely strategic transactions — could add thousands of cases to a pipeline already strained, with a deterrent effect on the very investment the law seeks to attract. And if the US and Europe consolidate their own rare-earth separation and refining capacity before Brazil scales its own, the country's negotiating position would weaken permanently.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>Câmara dos Deputados, <em>Projeto de Lei nº 2780/2024</em>, base text approved by the Lower House, 6 May 2026.</li>
+        <li>Senado Federal, ficha legislativa PL 2780/2024 (PNMCE, CIMCE, FGAM, PFMCE, CNPMCE).</li>
+        <li>IBRAM, <em>Seminário Internacional de Minerais Críticos e Estratégicos 2026</em>, Brasília, 9–10 June 2026: presentations by BNDES, FINEP, EMBRAPII, ANM, SGB-CPRM, CETEM, Itamaraty, Eurasia Group, SENAI-MG and the Government of Minas Gerais.</li>
+        <li>ICEX / Oficina Económica y Comercial de España en Brasilia, <em>Minerales Críticos y Estratégicos: Brasil–España</em>, internal study based on ESTACOM, DATACOMEX, TRADEMAP, SABI/Informa and Cámara de Comercio data, 2023–2025.</li>
+        <li>Ministerio de Economía, Comercio y Empresa de España / MME Brasil, <em>Memorando de Entendimiento sobre minerales fundamentales</em>, signed at the I Cumbre bilateral España-Brasil, Barcelona, 17 April 2026.</li>
+        <li>Tauil &amp; Chequer Advogados (Mayer Brown), "Brazil: Critical Minerals, Strategic Opportunities and Investment Framework", May 2026, citing IBRAM 2026–2030 investment data.</li>
+        <li>U.S. Department of State, <em>2026 Critical Minerals Ministerial Fact Sheet</em>, 5 February 2026.</li>
+        <li>U.S. Embassy &amp; Consulates in Brazil, "Brazil–U.S. Forum Discusses Cooperation and Investment in Critical Minerals", São Paulo, 18 March 2026.</li>
+        <li>European Commission, RAMP (Raw Materials Partnership for the Green and Digital Transition), consortium documentation, 2026.</li>
+        <li>CNN Brasil, "Política Nacional de Minerais Críticos: o conselho que quer ser Estado", May 2026.</li>
+        <li>Agência Brasil, "Câmara permite usar fundos de minerais críticos para outros minérios" and "Especialistas e municípios criticam PL sobre minerais críticos", 7 May 2026.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-macro">Brazil 2026 — Macro on an Election-Year Frame</a><a href="#latam-outlook">Latin America 2026 — The Differentiation Beneath the Aggregate</a><a href="#eu-mercosur">EU–Mercosur Partnership Agreement — State of Play</a><a href="#investment-pipeline">Investment Pipeline 2026 — Brazil &amp; Latin America</a><a href="#multilateral-finance">Multilateral and Development Finance in Latin America</a><a href="#brazil-china">Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</a>
+    </div>
+  </div>
+</article>
+
+<article class="report-view" id="r-brazil-macro" data-title="Brazil 2026 — Macro on an Election-Year Frame">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 02</div>
+    <h1>Brazil 2026 — Macro on an Election-Year Frame</h1>
+    <p class="lede">Selic still tight, growth slowing, fiscal frame under visible strain, and a presidential vote on 4 October. The year is decided by what comes after it.</p>
+    <div class="meta">
+      <span><b>Date</b> March 2026</span>
+      <span><b>Coverage</b> Brazil · Macro</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+    
+<p>Brazil enters the second half of 2026 with the cyclical picture intact: monetary policy is loosening from a high base, growth is decelerating, and the fiscal anchor is missing its target. The October election will determine whether the next administration delivers the consolidation that rating agencies and multilaterals now describe as necessary, or postpones it further.</p>
+
+<p>2026 GDP growth is forecast at 1.7%–1.9% (BBVA Research 1Q26 forecast; BCB Focus survey 15 May 2026), down from 2.3% in 2025. The Selic was cut to 14.75% in March 2026, the first reduction since June 2025, with the Focus survey projecting 13.25% by year-end. The 2025 nominal fiscal deficit closed at roughly 8.3% of GDP. Gross public debt in local currency sits at around 96% of GDP, and the 2026 primary-surplus target of 0.25% of GDP is widely viewed as insufficient to stabilise debt dynamics. Sovereign ratings remain in speculative grade — Moody's Ba1, S&amp;P BB, Fitch BB — but the credit-default swap has tightened materially, from 310 bps in 2022 to roughly 126 bps in September 2025.</p>
+
+<h2>Growth: deceleration is the base case</h2>
+
+<p>After 3.4% growth in 2024 — the strongest reading since 2021 — Brazil printed 2.3% in 2025 as monetary tightening fed through. Third-quarter 2025 GDP advanced just 0.1% quarter-on-quarter, confirming the inflection. Consensus 2026 forecasts cluster between 1.7% (BBVA Research) and 1.85% (Focus survey, 15 May 2026), with the IntelliNews <em>Brazil Outlook 2026</em> range running 1.5%–2.2%.</p>
+
+<p>Household consumption — 64% of GDP in 2024 — remains the principal driver, supported by the income-tax exemption that took effect in 2026, the private payroll-loan instrument for documented employees, and the minimum-wage adjustment rule. But the labour market is loosening modestly from its 5.4% trough (January 2026 moving quarter), credit conditions remain tight in real terms, and private investment is expected to decelerate further as political uncertainty around the October vote builds.</p>
+
+<h2>Monetary policy</h2>
+
+<p>The BCB, under Governor Gabriel Galípolo (in post since 1 January 2025), cut the Selic to 14.75% in March 2026 after holding at 15% from June 2025 — the highest policy rate since 2006. The Focus survey of 15 May 2026 anchors year-end expectations at 13.25%, with Bank of America projecting 11.25% by end-2026 on a more aggressive easing path.</p>
+
+<p>Headline inflation has moderated to 4.14% year-on-year in March 2026 (IBGE), but expected 2026 inflation in the Focus survey sits at 4.92% — still above the centre of the BCB's target band. Real interest rates therefore remain close to 11%, well above the BCB's own neutral-rate estimate. The implication is that the easing cycle has room to run, but at a deliberate pace and conditional on fiscal credibility.</p>
+
+<h2>Fiscal: the binding constraint</h2>
+
+<p>The fiscal framework introduced in 2023 set a glidepath from a primary deficit of 0.5% of GDP to a primary surplus of 1.0% of GDP by 2026. The actual path has fallen materially short. The 2025 nominal deficit closed near 8.3% of GDP. Debt service alone neared R$1 trillion. Goldman Sachs and Morningstar DBRS have flagged that a primary surplus well above 2% of GDP — several times the current target — would be required to stabilise debt-to-GDP at current real rates.</p>
+
+<p>Politically, the consolidation is deferred. In an election year, the government has deployed a R$700 bn stimulus package, an income-tax exemption affecting roughly 10 million taxpayers, and 24,000 new federal positions. Finance Minister Dario Durigan — in post since 20 March 2026, after Fernando Haddad's resignation to campaign for Governor of São Paulo — is regarded as a continuity appointment committed to the existing framework, but the room for in-year tightening is small.</p>
+
+<h2>External sector and currency</h2>
+
+<p>Oil and gas continue to anchor the external account. National hydrocarbon production reached a record 5.255 million barrels of oil equivalent per day, with the pre-salt complex accounting for 81.4% of output. Petrobras profits rebounded to US$4.7 bn (1Q26), and BP's Bumerangue discovery — with provisional resource estimates of 2.0–2.5 bn barrels — validates the basin's exploration thesis. Agribusiness exports remain the second pillar, with Brazilian soybean and beef benefiting from the EU–Mercosur tariff schedule in provisional application from May 2026.</p>
+
+<p>The real has been supported in 2026 by carry-trade flows attracted by the still-elevated Selic and by a softer dollar globally. The risk is asymmetric: an abrupt fiscal scare or a more dovish BCB pivot could compress the carry premium quickly.</p>
+
+<h2>What to watch</h2>
+
+<p>The 4 October 2026 first round, and a possible 25 October second round, will produce a mandate or a fragmentation. The Focus survey trajectory for 2027 inflation and Selic expectations is the cleanest read on BCB credibility. Sovereign-rating actions from Moody's and S&amp;P — particularly any further notching toward investment grade in 2027–28 — depend almost entirely on the post-election fiscal trajectory. The CBS/IBS consumption-tax overhaul, where regulatory uncertainty remains an investment hurdle, is the medium-term reform whose execution matters most.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>Banco Central do Brasil, <em>Focus Survey — Market Expectations</em>, 15 May 2026.</li>
+<li>IBGE, <em>Sistema Nacional de Índices de Preços ao Consumidor — IPCA</em>, March 2026.</li>
+<li>BBVA Research, <em>Brazil Economic Outlook 1Q26</em>, February 2026.</li>
+<li>Coface, <em>Brazil — Country File: Economic Risk Analysis</em>, May 2026.</li>
+<li>IntelliNews, <em>Brazil Outlook 2026</em>, January 2026.</li>
+<li>Goldman Sachs Global Investment Research; Morningstar DBRS sovereign-rating commentary 1Q26, cited in IntelliNews <em>Brazil Outlook 2026</em>.</li>
+<li>Petrobras, <em>1Q26 Financial Results</em>; ANP production statistics, March 2026.</li>
+<li>Datafolha; AtlasIntel/Bloomberg, presidential approval surveys, March 2026.</li>
+<li>Rio Times, "Lula Government 2026: Policies, Cabinet, Approval Ratings", April 2026.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-mining">Brazil's Critical Minerals: From Endowment to Industrial Policy</a><a href="#latam-outlook">Latin America 2026 — The Differentiation Beneath the Aggregate</a><a href="#eu-mercosur">EU–Mercosur Partnership Agreement — State of Play</a><a href="#investment-pipeline">Investment Pipeline 2026 — Brazil &amp; Latin America</a><a href="#multilateral-finance">Multilateral and Development Finance in Latin America</a><a href="#brazil-china">Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</a>
+    </div>
+  </div>
+</article>
+
+<article class="report-view" id="r-latam-outlook" data-title="Latin America 2026 — The Differentiation Beneath the Aggregate">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 03</div>
+    <h1>Latin America 2026 — The Differentiation Beneath the Aggregate</h1>
+    <p class="lede">Multilateral consensus puts the region at 2.1–2.3%. For the fourth straight year. The interesting story is the divergence underneath that flat line.</p>
+    <div class="meta">
+      <span><b>Date</b> April 2026</span>
+      <span><b>Coverage</b> Latin America · Macro</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+    
+<p>Multilateral consensus for Latin America &amp; the Caribbean in 2026 clusters tightly: ECLAC forecasts 2.3% regional GDP growth, the World Bank 2.1%, the IMF 2.2–2.3%. Behind that flat regional line sits a far more dispersed reality. Argentina is consolidating an ambitious orthodox stabilisation. Mexico is managing the most complicated US relationship in a generation. Chile and Colombia face binary political outcomes. Peru is executing a credible PPP pipeline. The opportunity set is in the divergence.</p>
+
+<p>South America is forecast at 2.4% growth in 2026, Central America at 3.2%, Mexico at 1.3%, and the Caribbean at 8.2% — that last reading falls to 1.7% if Guyana's oil output is excluded (ECLAC, April 2026). For the fourth consecutive year, regional growth has hovered around 2.3% — a "low-capacity-for-growth" pattern that ECLAC and the IDB now treat as structural rather than cyclical.</p>
+
+<h2>The regional aggregate</h2>
+
+<p>Four straight years of growth at roughly 2.3% have hardened into what ECLAC explicitly calls a "trap": low private investment, persistent informality, structural productivity gaps, and a tax base too narrow to fund the social transfers absorbing a rising share of public spending. The World Bank's April 2026 Economic Update for LAC arrived at a marginally lower 2.1% projection, citing a familiar mix: consumption resilient on real-wage gains, investment subdued under still-restrictive financing conditions, and external demand soft on global-trade fragmentation.</p>
+
+<p>Both institutions converge on the same diagnosis. The region has graduated from the COVID-19 shock without a productivity reset, and the binding constraint is no longer macroeconomic stability — most countries have rebuilt inflation and reserves credibility — but the capacity to translate that stability into investment.</p>
+
+<h2>Country differentiation</h2>
+
+<h3>Argentina — orthodox stabilisation, consolidating</h3>
+
+<p>The Milei administration entered 2026 politically fortified after La Libertad Avanza captured 40%+ in the October 2025 midterms (against 31% for the Peronist bloc), securing congressional leverage for labour-market and tax reforms. The macroeconomic backstop is significant: the IMF and US Treasury have underpinned the programme with up to US$40 bn in combined support, and the IDB extended an additional US$550 m guarantee in April 2026 alongside a US$2 bn World Bank instrument as part of a broader US$7.2 bn programmed package. Execution and social durability ahead of the 2027 mid-term cycle remain the binding constraints.</p>
+
+<h3>Mexico — USMCA review and the screening tightening</h3>
+
+<p>The Sheinbaum government is managing two unresolved tensions: the July 2026 USMCA review, and a Venezuela policy that complicates the Washington relationship. Nearshoring FDI remained material at US$34.3 bn in H1 2025, but the November 2025 reform of the Ley de Asociaciones Público-Privadas (LAPP) has tightened the screening regime for foreign capital in energy and logistics. CIEP-Banobras estimates a PPP pipeline of MXN 2.12 trillion in total investment, of which MXN 207 bn earmarked specifically for concessions, pointing to an active but more scrutinised investment frame.</p>
+
+<h3>Chile — political pivot toward PPP</h3>
+
+<p>President-elect José Antonio Kast, sworn in March 2026, has signalled a clear pivot toward public-private partnerships and an acceleration of stalled hospital, prison, highway and San Antonio port projects. Investor caution had slowed activity ahead of the November 2025 vote; the post-election dynamic is expected to deliver a modest uptick contingent on the rate cycle and the political balance in Congress. Renewable energy remains Chile's most active sector.</p>
+
+<h3>Colombia — reform fatigue, electoral inflection</h3>
+
+<p>The Petro administration enters the 2026 presidential cycle with fractured coalitions, ambitious but stalled reform proposals, and investor caution at high levels. The 4G/5G toll-road pipeline remains the regional benchmark for credible PPP frameworks — Allianz Global Investors and other long-term investors continued to participate through the political volatility, with the Pamplona–Cucuta Road (122.5 km, 2023) and Conexión Norte Road (145.6 km, 2024) as recent examples. But the macro outlook is binary in the second half of 2026, depending on the political transition.</p>
+
+<h3>Peru — quiet execution</h3>
+
+<p>Peru's PPP cadence is among the most reliable in the region. ProInversión's announced pipeline covers roughly 40 PPP projects worth around US$8 bn over the 2024–26 cycle. The credit anchor is Peru's BBB-/Baa1 sovereign rating, which preserves access to long-tenor international financing at competitive spreads. The 2026 political backdrop is the unresolved post-Castillo institutional cycle, but the technocratic continuity at ProInversión and the Ministerio de Economía has insulated the pipeline.</p>
+
+<h2>External backdrop</h2>
+
+<p>Three external vectors define the 2026 environment. US trade policy under the second Trump administration's tariff agenda has affected the region asymmetrically — Mexico through USMCA exposure, Brazil through a 10% tariff regime now in a 30-day working-group review, Central America and the Caribbean through cost-of-living transmission. China's commodity demand remains the underlying support for South American exports, but the Belt and Road infrastructure pipeline has slowed. The war in the Middle East — flagged by the IMF's April 2026 WEO update — has reintroduced energy-price volatility, which benefits Brazil, Venezuela and Guyana on the export side but compresses real incomes in net-importing economies.</p>
+
+<h2>The multilateral reset</h2>
+
+<p>The MDB community has responded to the low-growth trap with the largest capacity reset of the decade. The IDB Group, under President Ilan Goldfajn, has set a US$500 bn ten-year financing target — more than double the previous decade's volume — and launched the IDB LAC Minerals initiative in March 2026 to channel investment into regional supply chains. CAF has committed US$22 bn through 2035 to infrastructure and essential services. The World Bank advanced the largest Argentine support package in years. For European actors, the takeaway is structural: a meaningful share of regional capex over the next decade will be co-financed or de-risked by multilateral instruments.</p>
+
+<h2>What to watch</h2>
+
+<p>The Colombian and Peruvian 2026 political cycles, with binary implications for PPP execution. The USMCA review in July 2026 and its second-order effects on nearshoring flows. Argentine reserve accumulation and pass-through to inflation expectations. EU–Mercosur provisional application from 1 May 2026 — the trade-pillar tariff schedule will become a material factor in regional export competitiveness over the next twelve months. Sovereign-rating actions in the BB cluster (Brazil, Colombia), which determine the cost of regional concession financing.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>ECLAC, <em>Press release: Latin America and the Caribbean Will Grow 2.2% in 2026</em>, 27 April 2026.</li>
+<li>World Bank, <em>Latin America and the Caribbean — Economic Review</em>, April 2026.</li>
+<li>IMF, <em>World Economic Outlook — April 2026 update</em>.</li>
+<li>AS/COA, "IMF and World Bank's April 2026 Update: Latin America's Economic Outlook", 15 April 2026.</li>
+<li>Rio Times, "Latin America Economy 2026: Growth, Tariffs and Opportunities", April 2026.</li>
+<li>Buenos Aires Times, "IDB joins World Bank in backing Argentina's debt refinancing plan", 25 April 2026.</li>
+<li>IDB, communiqués from the 2026 Annual Meeting; IDB LAC Minerals launch, March 2026.</li>
+<li>ION Analytics / Infralogic, <em>Latin America's infrastructure faces a year of contrasts</em>, December 2025.</li>
+<li>Allianz Global Investors, <em>Financing Growth with Infrastructure in Latin America</em>, September 2025.</li>
+<li>GRI Institute, "Operators redefining concessions in Mexico", March 2026.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-mining">Brazil's Critical Minerals: From Endowment to Industrial Policy</a><a href="#brazil-macro">Brazil 2026 — Macro on an Election-Year Frame</a><a href="#eu-mercosur">EU–Mercosur Partnership Agreement — State of Play</a><a href="#investment-pipeline">Investment Pipeline 2026 — Brazil &amp; Latin America</a><a href="#multilateral-finance">Multilateral and Development Finance in Latin America</a><a href="#brazil-china">Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</a>
+    </div>
+  </div>
+</article>
+
+<article class="report-view" id="r-eu-mercosur" data-title="EU–Mercosur Partnership Agreement — State of Play">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 04</div>
+    <h1>EU–Mercosur Partnership Agreement — State of Play</h1>
+    <p class="lede">Twenty-five years of negotiation closed in January. The trade pillar entered provisional application on 1 May. What matters now is political durability.</p>
+    <div class="meta">
+      <span><b>Date</b> May 2026</span>
+      <span><b>Coverage</b> EU · Mercosur · Trade</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+    
+<p>The EU–Mercosur Partnership Agreement (EMPA) was signed on 17 January 2026, after twenty-five years of intermittent negotiation. The Interim Trade Agreement (iTA), an EU-exclusive instrument carved out of the broader package, entered provisional application on 1 May 2026, reshaping the tariff schedule for what was €57 bn in annual EU exports to Mercosur in 2024. The full EMPA — which requires ratification by all twenty-seven EU member states — sits in the longer political timeline, and a European Parliament referral has placed both instruments before the Court of Justice of the EU.</p>
+
+<p>Key dates: <strong>17 January 2026</strong> — EMPA and iTA signed in Brussels by all four founding Mercosur members and Commission President von der Leyen. <strong>21 January 2026</strong> — the European Parliament adopted (334–324, 11 abstentions) a resolution under Art. 218(11) TFEU referring both instruments to the CJEU, suspending the EP consent procedure for an estimated 16–18 months. <strong>17 March 2026</strong> — Paraguay completed its ratification, closing the Mercosur side (Argentina and Uruguay on 26 February; Brazil on 25 February). <strong>1 May 2026</strong> — the iTA entered provisional application.</p>
+
+<h2>Two instruments, one agreement</h2>
+
+<p>The EU–Mercosur package is structured around two parallel legal instruments. The <strong>EMPA</strong> covers political dialogue, cooperation and broader institutional provisions; ratification requires the consent of the European Parliament and, because it is a mixed agreement, ratification by all twenty-seven member-state parliaments. The <strong>iTA</strong> carves out the trade and investment chapters within the EU's exclusive competence, allowing provisional application without member-state ratification. The iTA will be repealed and replaced once the EMPA enters fully into force.</p>
+
+<p>The architecture is a deliberate response to lessons from CETA and the Singapore agreement. By separating the EU-exclusive trade chapters from the mixed political-pillar instrument, the Commission accelerated the moment at which economic benefits begin to flow, while preserving the democratic mandate for the broader partnership.</p>
+
+<h2>The Council vote: a politically narrow approval</h2>
+
+<p>The Council authorisation of 9 January 2026 was approved despite opposition from <strong>France, Poland, Ireland, Austria and Hungary</strong>, with <strong>Belgium</strong> abstaining. The opposition is not uniform in motivation. French and Polish positions reflect agricultural-sector concerns, particularly on beef, poultry, sugar and ethanol. Ireland's vote was driven by similar farm-sector exposure. Austrian opposition has centred on environmental conditionality and Mercosur compliance with the Paris Agreement and the EU Deforestation Regulation.</p>
+
+<p>The Commission's response has been a dedicated Mercosur safeguards regulation, transposing the agricultural safeguard provisions of the EMPA and the iTA into EU law. The regulation creates faster procedures and simpler triggers to suspend tariff preferences if Mercosur imports cause demonstrable harm to EU producers — an instrument designed to manage the political durability of the agreement through its early years.</p>
+
+<h2>The CJEU referral and what it actually means</h2>
+
+<p>The European Parliament's referral to the CJEU under Article 218(11) TFEU raises three principal questions: the legality of splitting the agreement into two instruments; the compatibility of the iTA's provisional application with the EU treaties given the EMPA's mixed character; and substantive environmental and human-rights compatibility issues.</p>
+
+<p>The practical effect is to suspend the EP consent procedure for an estimated 16–18 months. This does not stop the iTA — which is in provisional application as of 1 May 2026 — but it does delay the full entry into force of the EMPA, and creates a window in which a negative or partially negative CJEU opinion could force renegotiation of specific provisions.</p>
+
+<p>For business-planning purposes, the working assumption should be that the iTA tariff schedule is in effect for at least the next eighteen months regardless of the CJEU opinion, and that the EMPA's political and cooperation chapters are operating provisionally on the basis of the January 2026 Council decision.</p>
+
+<h2>What the iTA actually changes</h2>
+
+<p>For EU exporters into Mercosur, the headline change is the elimination of tariffs on roughly 91% of EU exports over a transitional period of up to ten years for most lines and longer for sensitive products. Brazil's bound tariff schedule has historically been one of the most restrictive in the G20. The largest gains for EU exporters are in autos and auto-parts (with a transitional cap and tariff phase-down of up to 18 years for battery EVs), machinery, chemicals, pharmaceuticals, ferro-alloys, wine and cheese.</p>
+
+<p>For Mercosur exporters into the EU, tariff-rate quotas cover the most sensitive products. The headline figures: beef 99,000 tonnes per year at a 7.5% in-quota duty; poultry 180,000 tonnes (phased over five years, zero in-quota tariff); sugar 180,000 tonnes (10,000 reserved for Paraguay, zero in-quota tariff); ethanol 650,000 tonnes (including a duty-free industrial-use quota); and additional quotas on pork, rice, honey, maize, sorghum, sweet corn and orange juice.</p>
+
+<p>For services and procurement, the EMPA opens Mercosur government procurement markets at scale for the first time and creates a structured framework for cross-border services trade. Spanish engineering, construction, environmental services and consulting firms are positioned to gain materially, particularly in concession and PPP procurement.</p>
+
+<p>The agreement does not yet contain a dedicated critical-minerals chapter, but the political-pillar architecture creates institutional channels through which the EU's Critical Raw Materials Act and Mercosur national policies (Brazil's PNMCE under PL 2780/2024, Argentina's lithium regime) can be operationally connected.</p>
+
+<h2>What to watch</h2>
+
+<p>The safeguards regulation will be tested almost immediately by French and Polish agricultural lobbies. The Commission's willingness to deploy it will determine whether the political coalition holds. The CJEU opinion, expected in 2027, could either consolidate the architecture or force a partial reopening. Brazilian and Argentine political cycles — Brazil's October 2026 election, Argentina's 2027 mid-terms — will alter the implementation timetable.</p>
+
+<p>The base case for the next twelve months is that the iTA delivers its commercial benefits, the safeguards regulation is invoked at least once in agricultural sectors, and the EMPA's political pillar consolidates the institutional architecture of EU–Mercosur cooperation.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>European Commission, <em>The EU–Mercosur trade agreement</em>, factsheets and provisional-application notes, April–May 2026.</li>
+<li>Council of the EU, "EU-Mercosur: Council greenlights signature of the comprehensive partnership and trade agreement", 9 January 2026.</li>
+<li>European Parliament, Legislative Train Schedule, "The trade pillar of the EU-Mercosur Partnership Agreement", March 2026.</li>
+<li>White &amp; Case LLP, "EU to provisionally apply EU–Mercosur Interim Trade Agreement pending CJEU opinion", April 2026.</li>
+<li>King &amp; Spalding, "European Union Signs EU–Mercosur Free Trade Agreement", February 2026.</li>
+<li>Borderlex, "EU-Mercosur trade pact: A detailed overview", 14 January 2026.</li>
+<li>ESM Magazine, "Is the EU-Mercosur Deal a Victory for Europe or a Threat to its Farmers?", May 2026.</li>
+<li>Federal Government of Germany, "EU signs Mercosur agreement", 6 March 2026.</li>
+<li>DG Trade, "EU-Mercosur interim trade agreement starts to provisionally apply", 30 April 2026.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-mining">Brazil's Critical Minerals: From Endowment to Industrial Policy</a><a href="#brazil-macro">Brazil 2026 — Macro on an Election-Year Frame</a><a href="#latam-outlook">Latin America 2026 — The Differentiation Beneath the Aggregate</a><a href="#investment-pipeline">Investment Pipeline 2026 — Brazil &amp; Latin America</a><a href="#multilateral-finance">Multilateral and Development Finance in Latin America</a><a href="#brazil-china">Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</a>
+    </div>
+  </div>
+</article>
+
+<article class="report-view" id="r-investment-pipeline" data-title="Investment Pipeline 2026 — Brazil &amp; Latin America">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 05</div>
+    <h1>Investment Pipeline 2026 — Brazil &amp; Latin America</h1>
+    <p class="lede">Behind the 2.3% regional headline sits an active concession and PPP pipeline. A map of where deal flow is concentrated, by country, sector and financing structure.</p>
+    <div class="meta">
+      <span><b>Date</b> February 2026</span>
+      <span><b>Coverage</b> LAC · Infrastructure</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+    
+<p>The regional headline — 2.3% growth, elevated real rates, electoral inflections — masks an active concession and PPP pipeline that has rebuilt momentum after the soft 2024–25 cycle. Five trends define the opportunity set for the coming twelve months: BNDES's renewed disbursement capacity in Brazil; Peru's quietly credible PPP cadence; Mexico's tighter but still active LAPP framework; Chile's expected post-election PPP acceleration; and Colombia's continued reference role in toll-road project finance. The EU–Mercosur provisional application sits across all of this as a tariff-and-procurement multiplier.</p>
+
+<p>BNDES disbursement guidance for infrastructure in Brazil is approximately US$58 bn in 2026 (BNamericas, February 2026), with the institutional target of approvals at 2% of GDP and disbursements at 1.5% of GDP by year-end, rising potentially to 2% by 2028. Peru's ProInversión 2024–2026 pipeline covers roughly 40 PPP projects worth US$8 bn. Mexico's Banobras-linked PPP pipeline totals MXN 2.12 trillion in investment, of which MXN 207 bn earmarked for concessions. Colombia's 4G/5G toll-road programme — the US$24 bn benchmark for credible regional PPP frameworks — remains the reference model for long-term investors.</p>
+
+<h2>Brazil: BNDES re-emerges as the anchor</h2>
+
+<p>The disbursement capacity of BNDES is the single most important variable in the Brazilian infrastructure pipeline, and 2026 guidance is the most ambitious in a decade. The bank has set institutional targets of approvals at 2% of GDP and disbursements at 1.5% by end-2026, with a path to 2% disbursements by 2028. In dollar terms, the 2026 figure implies roughly US$58 bn in infrastructure financing, anchored by FAT deposits (R$488.5 bn at March 2026), the FIIS social-infrastructure fund (R$5.1 bn), the Fleet Renewal Program (R$6.1 bn), and additional co-financing facilities with the NDB and the IDB.</p>
+
+<p>The sectoral allocation is concentrated on: energy transmission and renewables, where the transmission-PPP cycle remains the most reliable concession format; sanitation, building on the post-2020 regulatory framework; urban mobility and rail; and a new digital-infrastructure vehicle for AI and data centres, with initial endowment of R$500 m–R$1 bn announced in late 2025.</p>
+
+<p>The post-election fiscal trajectory will determine whether BNDES sustains this level. A government with a clear consolidation mandate could leverage the bank further as the principal counter-cyclical instrument; a fragmented outcome could compress the envelope.</p>
+
+<h2>Peru: the quiet credible execution</h2>
+
+<p>Peru does not generate the headlines that Brazil and Mexico do, but its PPP cadence is among the most reliable in the region. ProInversión's announced pipeline covers 40 PPP projects worth roughly US$8 bn over the 2024–26 cycle. The 2026 calendar is led by the <strong>Lima Peripheral Road Ring (US$2.4 bn)</strong>, the <strong>Marcona terminal port (US$405 m)</strong>, the <strong>Ancon industrial park (US$762 m)</strong>, the <strong>Huancayo–Huancavelica train (US$340 m)</strong>, and <strong>Stage 4 of the highland highway (US$914 m)</strong>. ProInversión has signalled that the Lima ring and Marcona port could be awarded on a 90-day timeline if no competing proponents emerge.</p>
+
+<p>The credit anchor is Peru's BBB-/Baa1 sovereign rating, which preserves access to long-tenor international financing at competitive spreads. The technocratic continuity at ProInversión and the Ministerio de Economía has insulated the pipeline from the unresolved post-Castillo institutional cycle.</p>
+
+<h2>Mexico: LAPP, USMCA review and the screening tightening</h2>
+
+<p>The Sheinbaum administration approved the LAPP reform in November 2025, tightening the screening of foreign capital in PPP projects with strategic exposure — particularly energy, ports and logistics. The reform did not close the pipeline. CIEP–Banobras estimates of MXN 2.12 trillion in PPP investment remain in force, with MXN 207 bn earmarked for concessions. But procurement timelines have lengthened, and the national-security assessment led by the Subsecretaría de Comercio Exterior is now a binding stage in adjudication for sensitive sectors.</p>
+
+<p>The July 2026 USMCA review compounds the uncertainty. Mexican procurement officials have indicated that infrastructure awards in transmission, water and hospital concessions remain on track regardless of the trade-policy outcome, but energy and logistics are exposed to a more conditional environment.</p>
+
+<h2>Chile: a clear post-election pivot</h2>
+
+<p>The Kast administration, in office since March 2026, has signalled an explicit PPP acceleration agenda. The priority list — communicated to the sector in early 2026 — covers hospitals, prisons, highways and the San Antonio port project. Investor caution in late 2025 reflected election-cycle uncertainty rather than a fundamental rating concern; the post-election dynamic is now expected to deliver a modest uptick contingent on rate-cycle conditions. Renewable energy remains the most active sector, with growing interest in natural gas reversing several years of policy-driven retreat.</p>
+
+<h2>Colombia: 4G/5G as the regional reference</h2>
+
+<p>Colombia's <strong>4th Generation (4G) toll-road programme</strong>, launched in 2014 under the National Infrastructure Development Plan, remains the regional benchmark for credible PPP frameworks. The programme envisaged roughly US$24 bn in investment across up to 40 PPPs delivering a nationwide toll-road network. Allianz Global Investors executed the Pamplona–Cucuta Road (122.5 km, 2023) and the Conexión Norte Road (145.6 km, 2024), reflecting the durability of the framework even through political volatility.</p>
+
+<p>The 2026 presidential election will determine the rhythm of the 5G programme that succeeds it. The base case is continuity; a more disruptive political outcome would compress pipeline visibility for at least twelve to eighteen months.</p>
+
+<h2>Financing structures</h2>
+
+<p>Three structures dominate 2026 deal flow. BNDES-led senior debt with multilateral co-financing (IDB, NDB) remains the anchor for Brazilian PPPs, with spreads compressed by the TR-indexed pricing reference. Local-currency project bonds have re-emerged in Colombia and Peru, supported by domestic pension-fund demand and long-tenor international investors such as Allianz GI. Blended-finance structures combining IDB Invest, CAF and commercial-bank tranches are increasingly the standard for energy-transition projects and have become the entry point for European DFIs (FMO, AFD's Proparco, Spain's COFIDES) into the regional pipeline.</p>
+
+<h2>What to watch</h2>
+
+<p>The Brazilian October 2026 election, with implications for the BNDES envelope and concession-renewal cadence. The USMCA July 2026 review and second-order effects on Mexican infrastructure pipeline. The Colombian presidential cycle and continuity of the 4G/5G frame. EU–Mercosur safeguards regulation invocation, with implications for Spanish industrial-services market access. Real-rate trajectories across the region — particularly in Brazil and Colombia, where concession financing costs are most sensitive.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>BNamericas, "BNDES forecasts US$58 billion to finance infrastructure in Brazil in 2026", February 2026.</li>
+<li>BNDES Investor Relations, <em>Funding Sources</em>, March 2026.</li>
+<li>BNDES &amp; NDB, <em>BNDES-NDB Sustainable Infrastructure Project</em>, 2025.</li>
+<li>ProInversión (Peru), PPP pipeline announcements, 2024–26.</li>
+<li>Trade.gov / U.S. Department of Commerce, "Peru Infrastructure Opportunities".</li>
+<li>CIEP / Banobras (Mexico), PPP pipeline data, March 2026.</li>
+<li>ION Analytics / Infralogic, <em>Latin America's infrastructure faces a year of contrasts</em>, December 2025.</li>
+<li>Allianz Global Investors, <em>Financing Growth with Infrastructure in Latin America</em>, September 2025.</li>
+<li>GRI Institute, "Operators redefining concessions in Mexico", March 2026.</li>
+<li>BNamericas, "Pátria Investments targets opportunities in Latin American infrastructure", February 2026.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-mining">Brazil's Critical Minerals: From Endowment to Industrial Policy</a><a href="#brazil-macro">Brazil 2026 — Macro on an Election-Year Frame</a><a href="#latam-outlook">Latin America 2026 — The Differentiation Beneath the Aggregate</a><a href="#eu-mercosur">EU–Mercosur Partnership Agreement — State of Play</a><a href="#multilateral-finance">Multilateral and Development Finance in Latin America</a><a href="#brazil-china">Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</a>
+    </div>
+  </div>
+</article>
+
+<article class="report-view" id="r-multilateral-finance" data-title="Multilateral and Development Finance in Latin America">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 06</div>
+    <h1>Multilateral and Development Finance in Latin America</h1>
+    <p class="lede">IDB at US$500 bn over ten years, CAF at US$22 bn through 2035, BNDES at its largest envelope in a decade. The next decade of regional capex runs through these balance sheets.</p>
+    <div class="meta">
+      <span><b>Date</b> April 2026</span>
+      <span><b>Coverage</b> LAC · Development finance</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+    
+<p>Multilateral development finance in Latin America &amp; the Caribbean is being reshaped on a scale not seen since the post-2008 cycle. The IDB Group has set a US$500 bn ten-year financing target, more than double the previous decade's volume. CAF has committed US$22 bn through 2035, focused on infrastructure and essential services. The World Bank has advanced its largest Argentine support package in a generation, and BNDES has positioned itself to anchor a sustainable-infrastructure pipeline in partnership with the NDB. For investors, exporters and DFIs, reading the MDB pipeline is now part of reading the regional opportunity set.</p>
+
+<h2>Why the reset matters</h2>
+
+<p>Latin America's "low-growth trap" — four years of regional GDP growth at roughly 2.3% — is no longer treatable as a cyclical phenomenon. ECLAC, the World Bank and the IDB now frame it as a structural failure of investment translation: macroeconomic stability has been rebuilt, but private capital formation has not followed. The MDB community's response is to reposition multilateral balance sheets as the catalytic layer that de-risks regional infrastructure and energy-transition investment.</p>
+
+<p>The 2026 architecture is more coordinated than at any point since the post-2008 reset. The IDB, World Bank and CAF announced a joint security-policy framework in August 2024 and have layered subsequent climate and minerals partnerships on top. The IDB and CAF underpinned the Argentine adjustment programme in tandem in April 2026. The BNDES–NDB facility opens a new institutional channel for South–South co-financing.</p>
+
+<h2>IDB Group: scale and the new instruments</h2>
+
+<p>Under President Ilan Goldfajn, the IDB Group has reframed its mandate around two operational principles: <strong>scale</strong> (US$500 bn capacity over a decade) and <strong>impact</strong> (the 2025 Impact Report tracks 34 m people accessing health and nutrition services and 2.6 m gaining broadband through IDB-financed operations). The operational priorities for 2026 cover citizen security, fiscal management, energy and social-protection access, healthcare, the digital economy and SME finance.</p>
+
+<p>Three IDB initiatives bear particular attention for European and Spanish investors. <strong>IDB LAC Minerals</strong>, launched in March 2026, channels value-added supply chains originating in the region toward trusted partner economies — a structured entry point for Spanish industrial groups in processing technology. The <strong>IDB Invest 2026 programme</strong> prioritises social and productive infrastructure, healthcare access, SMEs, sustainable agribusiness, export manufacturing and lithium, alongside second-generation reforms and strategic provincial investments. The <strong>IDB–GEF partnership under GEF-9</strong> covers US$3.9 bn in GEF resources channelled through the IDB and other implementing agencies over June 2026–June 2030, with debt-for-nature conversions a structured instrument now in use in the region.</p>
+
+<h2>CAF: the sovereign, regionally-owned channel</h2>
+
+<p>The Development Bank of Latin America and the Caribbean (CAF) has emerged from the 2024–25 capitalisation cycle with a clearer mandate to address structural inequality through infrastructure and essential services. The US$22 bn allocation through 2035 announced at the G20 Summit in Brazil in November 2024 is anchored on three operational pillars: improving healthcare in the Amazon basin (with malaria and tropical-disease focus), strengthening evidence-based policy capacity in member countries, and direct infrastructure and essential-service investment. CAF's comparative advantage remains its sovereign ownership by Latin American and Caribbean states, which preserves political legitimacy in periods when bilateral US and EU finance becomes politically constrained.</p>
+
+<h2>World Bank: Argentina as the catalytic case</h2>
+
+<p>The World Bank's most visible 2026 deployment in the region is the Argentine package, with a US$2 bn guarantee structured to allow Buenos Aires to refinance more expensive debt with lower-cost instruments. The IDB extended a parallel US$550 m guarantee and accelerated the broader US$7.2 bn programmed package. The instrument design — guarantees rather than direct lending — reflects the broader MDB shift toward catalytic finance that mobilises private capital rather than substituting for it.</p>
+
+<p>Beyond Argentina, the World Bank's April 2026 LAC Economic Update has anchored the consensus diagnosis on the low-growth trap and signalled an industrial-policy turn that connects to the regional MDB community's emerging frame.</p>
+
+<h2>BNDES: anchor of the Brazilian pipeline</h2>
+
+<p>BNDES is not formally a multilateral, but it functions in 2026 as the anchor counterparty for multilateral co-financing in Brazil. Its 2026 disbursement target of 1.5% of GDP — roughly US$58 bn in infrastructure — combined with co-financing relationships with the IDB (Infrastructure Credit Fund), the NDB (sustainable-infrastructure facility), the World Bank and bilateral DFIs makes it the de facto channel through which European capital reaches the Brazilian PPP pipeline. The new BNDES AI and data-centre investment fund, launching with R$500 m–R$1 bn initial endowment, opens a digital-infrastructure channel that did not exist twelve months ago.</p>
+
+<h2>Implications for Spanish and European actors</h2>
+
+<p>For Spanish DFIs (COFIDES, ICO), industrial groups and consulting firms, three implications follow. The scale of MDB-de-risked deal flow is now sufficient to justify dedicated regional teams and structured-finance capacity. The EU–Mercosur framework, in provisional application from May 2026, creates institutional channels through which European industrial-policy instruments (CRMA, Global Gateway) can be operationally connected to MDB co-financing. The blended-finance discipline required to operate alongside the IDB, CAF and NDB is now the entry standard for serious regional engagement.</p>
+
+<p>The strategic message is straightforward. The MDB community has rebuilt its balance-sheet capacity in LAC at a moment when public finances across the region are constrained. The next decade's regional capex pipeline will be co-financed and de-risked by these instruments at a materially higher share than the previous decade. Reading the MDB pipeline is now reading the regional opportunity set.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>IDB, <em>2025 Impact Report</em> and 2026 Annual Meeting communiqués (Nation News, March 2026).</li>
+<li>IDB, press release on IDB LAC Minerals initiative, March 2026.</li>
+<li>IDB &amp; GEF, <em>Scaling Environmental Solutions: the IDB-GEF Partnership</em>, May 2026.</li>
+<li>CAF, ECLAC, IDB and PAHO, joint statement at Brazil's G20 Summit, November 2024.</li>
+<li>World Bank, <em>Latin America and the Caribbean — Economic Review</em>, April 2026.</li>
+<li>Buenos Aires Times, "IDB joins World Bank in backing Argentina's debt refinancing plan", 25 April 2026.</li>
+<li>BNDES, <em>BNDES and IDB launch the Infrastructure Credit Fund</em>, institutional release.</li>
+<li>BNDES-NDB <em>Sustainable Infrastructure Project</em>, project documentation.</li>
+<li>Data Center Dynamics, "Brazil's BNDES works to create fund for AI and data centers in 2026", December 2025.</li>
+<li>Global Infrastructure Hub, <em>Guidance Note on National Infrastructure Banks &amp; Similar Facilities — Brazil case study</em>.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-mining">Brazil's Critical Minerals: From Endowment to Industrial Policy</a><a href="#brazil-macro">Brazil 2026 — Macro on an Election-Year Frame</a><a href="#latam-outlook">Latin America 2026 — The Differentiation Beneath the Aggregate</a><a href="#eu-mercosur">EU–Mercosur Partnership Agreement — State of Play</a><a href="#investment-pipeline">Investment Pipeline 2026 — Brazil &amp; Latin America</a><a href="#brazil-china">Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</a>
+    </div>
+  </div>
+</article>
+
+
+<article class="report-view" id="r-brazil-china" data-title="Brazil–China: The New Architecture of a Bilateral That Has Changed Shape">
+  <div class="wrap">
+    <a class="back" href="#">← Back to portfolio</a>
+    <div class="ref">Briefing 07</div>
+    <h1>Brazil–China: The New Architecture of a Bilateral That Has Changed Shape</h1>
+    <p class="lede">Chinese FDI in Brazil grew over 100% in the last year, distributed across 39 simultaneous projects. The bilateral has moved from commodity trade to industrial integration — and that changes the risk calculus for everyone else.</p>
+    <div class="meta">
+      <span><b>Date</b> March 2026</span>
+      <span><b>Coverage</b> Brazil · China · Geopolitics</span>
+      <span><b>Author</b> N. V. Reaño Miranda</span>
+    </div>
+
+<p>China has been Brazil's principal trading partner since 2009, but the content of that relationship has changed substantially in the last decade. In the last year alone, Chinese direct investment in Brazil grew by more than 100%, distributed across 39 simultaneous projects spanning automotive manufacturing, port infrastructure, artificial intelligence, pharmaceuticals and agribusiness. Between 2019 and 2024, China renewed all ten of the products it exports most to Brazil — today dominated by electric vehicles, solar panels and telecom equipment. Brazil, in the same period, exports essentially the same basket as a decade ago: soy, oil and iron ore account for 75% of its shipments to China.</p>
+
+<p>That asymmetry — China climbing the value chain while Brazil remains anchored to primary exports — is the structural tension that runs through the entire relationship.</p>
+
+<h2>The reindustrialisation vector</h2>
+
+<p>The automotive sector is the most visible case. In early 2024, BYD was already the fifth best-selling brand in Brazil with 6.26% of the market, overtaking Renault, Jeep and Toyota. There are now 15 Chinese brands operating in the country, offering electric vehicles at the same prices as combustion-engine cars (R$110,000–120,000). The strategy is to reconvert idle assets: factories abandoned by GM, Ford and Volkswagen are being transformed into Chinese electric-manufacturing plants within months. BYD installed in Camaçari, Bahía — on the plant Ford closed in 2021 — its largest offshore investment in the world, including a local R&amp;D centre.</p>
+
+<p>In rail, CRRC will manufacture trains on Brazilian territory with BNDES financing of approximately R$6 bn, conditioned on technology transfer. In artificial intelligence, Brazil offers what the US and Europe do not for data centres: clean energy in abundance. The Ministry of Finance estimates that realising half the permits already filed for data-centre installations could add US$150 bn annually to Brazil's export balance.</p>
+
+<h2>Energy, minerals and green fuels</h2>
+
+<p>Brazil holds three energy assets that China needs and that have no immediate global substitutes: niobium (90% of world production), copper at scale (Vale is investing R$70 bn to reach 700,000 tonnes per year by 2030) and bioethanol (30 million tonnes of annual capacity, double the United States). The global energy transition cannot occur without these inputs, which gives Brazil a strong negotiating position.</p>
+
+<p>On green fuels, aviation and maritime transport cannot be electrified directly: they depend on SAF (Sustainable Aviation Fuel) and bio-methanol. Brazilian sugarcane bioethanol is the only feedstock scalable enough to produce SAF at an industrial level — the recycled cooking oil that China currently uses has a physical ceiling of 40 million tonnes, insufficient for projected demand. Brazil has already negotiated an agreement with the Chinese state aircraft manufacturer COMAC and the shipping line COSCO to develop the Port of Suape (Pernambuco) as a SAF and bio-methanol production hub. The open question is whether Brazil will export crude ethanol for China to manufacture the SAF, or will insist that the green refineries be built on Brazilian soil.</p>
+
+<h2>Infrastructure and logistics</h2>
+
+<p>Brazil exports US$350 bn annually in products that cross the country almost exclusively by truck. Rail's share of the transport matrix is 20%; the target is 35%, with eight major corridors currently in the bidding process. Three projects are ready for immediate auction: the Southeast Rail Ring (connecting Rio de Janeiro to Porto de Açu), the East–West Corridor (linking Mato Grosso to Atlantic ports, with a planned future connection to the Chinese port of Chancay in Peru), and the Malha Oeste (for Mato Grosso do Sul cellulose).</p>
+
+<p>China is already present in the Port of Paranaguá and has expressed interest in the auction of the Port of Santos, the largest in South America, announcing the dispatch of a technical delegation in June 2026. Shanghai–Latin America maritime routes grew by over 20% in the first quarter of 2026, becoming the fastest-expanding routes in the current context.</p>
+
+<h2>Green finance and the taxonomy problem</h2>
+
+<p>The Bank of China manages over 45 trillion yuan in green loans; the Banco do Brasil has mobilised R$415 bn in sustainable initiatives with a target of R$500 bn by 2030 and has raised R$7 bn in Asian and international markets through Green Bonds. The volume of available capital on both sides is considerable. The obstacle is not quantity but criteria: what Brazil certifies as sustainable investment does not always fit the taxonomy of Chinese exchanges, and vice versa. The institutional response is the Brasil Investment Platform (BIP), a four-ministry environmental validation platform that acts as a state guarantee seal for foreign investors.</p>
+
+<p>More than 5,000 Chinese-listed companies are now required by the Shanghai and Hong Kong exchanges to report detailed carbon-impact data across their entire global supply chain — creating a regulatory incentive for Chinese companies operating in Brazil to do so with verifiable environmental standards.</p>
+
+<h2>The 'Custo Brasil' and operational risk</h2>
+
+<p>The barrier most cited by Chinese investors across every panel of the Summit was the Brazilian tax and legal environment. The overlap of federal, state and municipal taxes, with disproportionate fines for formal errors, raises the cost of operations before they produce results. Without fiscal simplification, Brazil will continue to lose investment decisions to more predictable neighbouring markets.</p>
+
+<h2>What to watch — and what it means for third parties</h2>
+
+<p>Two structural risks run through every axis of this relationship. The first is that Brazil captures investment flows without achieving local industrialisation, replicating the historical pattern of exporting inputs whose value is generated in the destination country. The second is technological lock-in: the adoption of Chinese standards in power grids, rail, ports and energy metering raises switching costs for alternative systems.</p>
+
+<p>For European and Spanish actors, the implications are direct. Chinese state-backed capital operates with a long-term logic and risk tolerance that private capital cannot match. A bilateral green-finance taxonomy that diverges from EU standards could segment capital markets. Brazil as a Chinese export platform into the rest of Latin America would compete directly with European products in those markets. And Chinese consolidation of Santos and Paranaguá would give Beijing logistical control over the export flows of critical raw materials that Europe is simultaneously trying to secure.</p>
+
+    <div class="sources">
+      <h3>Sources</h3>
+      <ol>
+        <li>Valor Econômico / CEBRI / CPAFFC, <em>Summit Valor Brasil-China 2026</em>, Shanghai, 2026: panel proceedings and presentations.</li>
+        <li>Zhu Tianqi, Renmin University of China, <em>Trustshore model</em>, presented at the Summit.</li>
+        <li>BYD; CRRC; COMAC/COSCO; Shanghai International Port Group — corporate announcements cited at the Summit.</li>
+        <li>Bank of China; Banco do Brasil — green-finance portfolio data presented at the Summit.</li>
+        <li>BNDES; Ministry of Finance of Brazil — data-centre and rail financing figures cited at the Summit.</li>
+        <li>Vale — copper investment programme (R$70 bn, 700,000 t/year target by 2030) cited at the Summit.</li>
+      </ol>
+    </div>
+    <div class="also">
+      <h3>Other briefings</h3>
+      <a href="#brazil-mining">Brazil's Critical Minerals: From Endowment to Industrial Policy</a><a href="#brazil-macro">Brazil 2026 — Macro on an Election-Year Frame</a><a href="#latam-outlook">Latin America 2026 — The Differentiation Beneath the Aggregate</a><a href="#eu-mercosur">EU–Mercosur Partnership Agreement — State of Play</a><a href="#investment-pipeline">Investment Pipeline 2026 — Brazil &amp; Latin America</a><a href="#multilateral-finance">Multilateral and Development Finance in Latin America</a>
+    </div>
+  </div>
+</article>
+
+
+<script>
+function showMain() {
+  document.getElementById('view-main').style.display = '';
+  document.querySelectorAll('.report-view').forEach(function (r) { r.classList.remove('active'); });
+  document.title = 'Natalia Valentina Reaño Miranda';
+}
+function showReport(slug) {
+  var r = document.getElementById('r-' + slug);
+  if (!r) { showMain(); return; }
+  document.getElementById('view-main').style.display = 'none';
+  document.querySelectorAll('.report-view').forEach(function (x) { x.classList.remove('active'); });
+  r.classList.add('active');
+  window.scrollTo(0, 0);
+  var t = r.getAttribute('data-title');
+  if (t) document.title = t + ' — N. V. Reaño Miranda';
+}
+function route() {
+  var h = (location.hash || '').replace('#', '');
+  if (h) { showReport(h); } else { showMain(); }
+}
+window.addEventListener('hashchange', route);
+document.addEventListener('DOMContentLoaded', route);
+</script>
+</body>
+</html>
